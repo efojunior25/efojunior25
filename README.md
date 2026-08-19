@@ -12,10 +12,17 @@
 
 ---
 
+### 🚀 PruPru Digital Services
+
+Fundador da **[PruPru Digital Services](https://prupru.org)** — sites institucionais de alta velocidade, sistemas sob medida e ferramentas SaaS próprias (Ponto Online, Agendamento) para pequenas empresas e profissionais autônomos. Nasceu do **PruPru.exe**, utilitário gratuito de diagnóstico e otimização para Windows, criado para resolver a dor de suítes pesadas cheias de upsell escondido.
+
+---
+
 ### 🌐 Redes
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/efojunior25/)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:efojunior25@gmail.com)
+[![PruPru](https://img.shields.io/badge/PruPru.org-6f42c1?style=for-the-badge&logo=googlechrome&logoColor=white)](https://prupru.org)
 
 ---
 
@@ -29,10 +36,3 @@
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-
----
-
-### 📊 GitHub Stats
-
-![Edson's GitHub stats](https://github-readme-stats.vercel.app/api?username=efojunior25&show_icons=true&theme=default)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=efojunior25&layout=compact)
