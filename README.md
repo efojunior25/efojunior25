@@ -15,7 +15,7 @@
 
 ## 🇧🇷 Português
 
-Desenvolvedor Backend Java e Full-Stack com **~4 anos de experiência em produção** construindo plataformas corporativas, sistemas orientados a segurança e produtos SaaS próprios — unindo arquitetura limpa, **AppSec/LGPD**, testes automatizados de alta cobertura e pipelines CI/CD.
+Desenvolvedor Backend Java e Full-Stack com **mais de 3 anos de experiência em produção** construindo plataformas corporativas, sistemas orientados a segurança e produtos SaaS próprios — unindo arquitetura limpa, **AppSec/LGPD**, testes automatizados de alta cobertura e pipelines CI/CD.
 
 - 🏗️ **RD Distribuidora (`ConectaRD`):** Responsável ponta a ponta pela construção de código, arquitetura, segurança, testes e CI/CD de **13 módulos em produção** (`Java 21`, `Spring Boot 4.1`, `Spring Security 7`, `React 19`, `TypeScript`, `PostgreSQL` com 232 migrações Flyway, `SQL Server` BI read-only com replicação de 200 GB e cache Caffeine `< 2s`, criptografia `AES-GCM + HMAC`, arquitetura `mTLS` documentada, **42 workflows CI/CD** e **7.881 testes automatizados** com **98,1% de cobertura no backend** e **93,1% no frontend**).
 - 🌐 **Mercado Livre (Commerce Security):** Autor original e principal contribuidor (**68% backend / 59% frontend**) do módulo de validação automática de conformidade de switches integrado à plataforma de gestão de rede Cisco, validando **1.000+ dispositivos** e reduzindo em **30%** o tempo operacional dos processos automatizados.
@@ -26,7 +26,7 @@ Desenvolvedor Backend Java e Full-Stack com **~4 anos de experiência em produç
 
 ## 🇺🇸 English
 
-Backend Java & Full-Stack Software Engineer with **~4 years of production experience** delivering enterprise platforms, security-focused systems, and independent SaaS products — combining clean architecture, **AppSec/LGPD hardening**, high-coverage automated testing, and CI/CD pipelines.
+Backend Java & Full-Stack Software Engineer with **3+ years of production experience** delivering enterprise platforms, security-focused systems, and independent SaaS products — combining clean architecture, **AppSec/LGPD hardening**, high-coverage automated testing, and CI/CD pipelines.
 
 - 🏗️ **RD Distribuidora (`ConectaRD`):** End-to-end owner of coding, system architecture, security, test automation, and CI/CD across **13 production modules** (`Java 21`, `Spring Boot 4.1`, `Spring Security 7`, `React 19`, `TypeScript`, `PostgreSQL` with 232 Flyway migrations, read-only `SQL Server` BI with 200 GB replication and sub-2s Caffeine caching, `AES-GCM + HMAC` encryption, documented `mTLS` architecture, **42 CI/CD workflows**, and **7,881 automated tests** reaching **98.1% backend / 93.1% frontend line coverage**).
 - 🌐 **Mercado Livre (Commerce Security):** Original author and #1 contributor (**68% backend / 59% frontend commits**) of an automated switch compliance module integrated with a **Cisco network management platform**, validating **1,000+ devices** and reducing automated process operation time by **30%**.
@@ -39,8 +39,8 @@ Backend Java & Full-Stack Software Engineer with **~4 years of production experi
 
 | Projeto / Product | Stack | Destaques / Highlights |
 | :--- | :--- | :--- |
-| **[Natal Vagas](https://natalvagas.com.br)** | React, TypeScript, Vite, Tailwind, Cloudflare Pages/Functions, D1, Python, Playwright | Portal gratuito de empregos no RN (**650+ vagas curadas**, **~1,1k visitas / ~2k pageviews reais/mês**, LCP P75 1,4s, CLS 0, 99,97% disponibilidade), gerador ATS e Pix mTLS (Efí Bank). |
-| **[PruPru Digital Services](https://prupru.org)** · [`prupru-app`](https://github.com/efojunior25/prupru-app) | Cloudflare Workers + KV, PowerShell, Batch, Bash, Zsh | Plataforma multilíngue (115+ artigos PT/EN/ES, **~500 visitas reais/mês**, LCP P75 1,06s, 85,6% cache) + suíte portátil open-source v1.4 (17 utilitários Windows/Linux/macOS). |
+| **[Natal Vagas](https://natalvagas.com.br)** | React, TypeScript, Vite, Tailwind, Cloudflare Pages/Functions, D1, Python, Playwright | Portal gratuito de empregos no RN (**650+ vagas curadas**, **~1,1k visitas / ~2k pageviews reais/mês**, LCP P75 1,4s, CLS 0), gerador ATS e Pix mTLS (Efí Bank). |
+| **[PruPru Digital Services](https://prupru.org)** · [`prupru-app`](https://github.com/efojunior25/prupru-app) | Cloudflare Workers + KV, PowerShell, Batch, Bash, Zsh | Plataforma multilíngue (115+ artigos PT/EN/ES, **~500 visitas reais/mês**, LCP P75 1,06s, 85,6% cache) + suíte portátil v1.4 (17 utilitários Windows/Linux/macOS). |
 | **[OrçaFin](https://github.com/efojunior25/orcafin)** | Java 21, Spring Boot 4, PostgreSQL 16, Flyway, React 19, TypeScript, Docker, Ollama, Whisper | Organizador financeiro full-stack containerizado com JWT HttpOnly, conciliação OFX/CSV/PDF, lançamento por texto/áudio via IA local e bot WhatsApp. |
 | **[Cisco Switch Compliance Checker](https://github.com/efojunior25/cisco-switch-compliance-checker)** | Java 21, Spring Boot 3, Strategy, Facade, JUnit 5, AssertJ | Parser Cisco IOS + motor de regras de conformidade de rede (port-security, 802.1X/MAB, DHCP snooping) — reconstrução 100% original de portfólio com 12 testes. |
 | **[Notrya Modas](https://github.com/efojunior25/NotryaModas)** | Java 21, Spring Boot 3, Spring Security JWT, MySQL, Flyway, React 19, TypeScript, Tailwind | Catálogo de e-commerce de moda full-stack + painel admin com gestão de variações, mídia e CI. |
